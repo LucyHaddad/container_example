@@ -1,0 +1,20 @@
+{
+	"name": "Example Dev Container Config",
+	"image": "docker.io/library/python:3.10-bookworm",
+	"runArgs": ["--security-opt=label=type:container_runtime_t"],
+    "remoteEnv": { "HOME": "" },
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-toolsai.jupyter",
+				"ms-toolsai.vscode-jupyter-cell-tags",
+				"ms-toolsai.jupyter-renderers",
+				"ms-python.python",
+				"ms-python.vscode-pylance",
+				"ms-vscode-remote.remote-containers",
+				"ms-toolsai.jupyter-keymap"
+			]
+		}
+    },
+	"postCreateCommand": "python hello.py"
+}
